@@ -1,0 +1,6 @@
+# VirtualBuddy is a native macOS (Swift/Xcode) app, which can't be compiled on Netlify.
+# The repository is published as static files instead, with a generated index page
+# that links to every file.
+[build]
+  command = "node Scripts/generate-netlify-index.mjs"
+  publish = "."
